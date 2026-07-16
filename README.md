@@ -114,6 +114,8 @@ For an outline-to-draft workflow, use the complete copy-and-fill template in [`p
 
 The drafting workflow includes a specificity gate. It aims to connect actor, target/population, method, output, and decision/use within each substantive sentence. If the outline cannot support that density, the skill returns a placeholder and focused question rather than smoothing the gap with generic NIHR-style prose.
 
+It also applies two consistency gates. The temporal gate separates completed work, current evidence, proposed activities, and anticipated outputs, preventing known results or post-hoc exclusions from being rewritten as future plans. The method gate distinguishes sampling from allocation and checks design, eligibility, sample rationale, comparator, timing, outcomes, analysis, missing data, quality assurance or blinding, and ethics. Missing elements remain explicit rather than being invented.
+
 ### Input quality determines output quality
 
 For the closest match to the reference application's form and style, provide:
@@ -125,6 +127,8 @@ For the closest match to the reference application's form and style, provide:
 - the roles of patients, the public, and other stakeholders;
 - expected outputs and the route by which each output will inform policy or practice;
 - uncertainties, limitations, and claims that must not be overstated.
+
+For reconstruction tests or proposals developed from completed studies, also state the project status and temporal frame. When sharing Markdown across Windows tools, save it as UTF-8; the supplied prompt requests ASCII punctuation by default to reduce encoding-dependent character corruption.
 
 The skill can then develop the sequence `problem and evidence -> evidence gap -> research aim/question -> methods -> public involvement -> knowledge mobilisation -> policy/practice use`. With fewer than five of the seven information groups, the supplied prompt instructs the skill to return a scaffold and focused questions rather than generic finished prose.
 
