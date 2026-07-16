@@ -110,9 +110,28 @@ Validation is strict by default. It reports `schema_valid` separately from `evid
 
 Use these prompts with Codex or Claude after the skill is installed.
 
-For an outline-to-draft workflow, use the complete copy-and-fill template in [`prompts/draft-from-outline.md`](prompts/draft-from-outline.md). It accepts a short project outline, applies the tracked personal profile, and marks missing evidence or details instead of inventing them.
+For an outline-to-draft workflow, use the complete copy-and-fill template in [`prompts/draft-from-outline.md`](prompts/draft-from-outline.md). It applies the tracked personal profile but does not invent project substance. A detailed outline can produce application-like prose; a sparse outline produces a development scaffold with explicit gaps.
 
 The drafting workflow includes a specificity gate. It aims to connect actor, target/population, method, output, and decision/use within each substantive sentence. If the outline cannot support that density, the skill returns a placeholder and focused question rather than smoothing the gap with generic NIHR-style prose.
+
+### Input quality determines output quality
+
+For the closest match to the reference application's form and style, provide:
+
+- the problem and supporting evidence;
+- the population, setting, and scope;
+- a specific research question;
+- review or analysis methods and stages;
+- the roles of patients, the public, and other stakeholders;
+- expected outputs and the route by which each output will inform policy or practice;
+- uncertainties, limitations, and claims that must not be overstated.
+
+The skill can then develop the sequence `problem and evidence -> evidence gap -> research aim/question -> methods -> public involvement -> knowledge mobilisation -> policy/practice use`. With fewer than five of the seven information groups, the supplied prompt instructs the skill to return a scaffold and focused questions rather than generic finished prose.
+
+There are two distinct modes:
+
+- **Rewrite mode:** preserves supplied content and changes terminology, cadence, certainty, and structure. It does not design missing research content.
+- **Outline-to-draft mode:** organises sufficiently detailed project information into a grant section. Missing content remains marked for the applicant.
 
 ### Draft a section
 
@@ -120,17 +139,20 @@ The drafting workflow includes a specificity gate. It aims to connect actor, tar
 Use $grant-writing-assistant. Using the supplied profile, source documents, and funder rubric, draft the Specific Aims section. Preserve all factual claims and citations. Do not invent outcomes, numbers, collaborators, or methods. Return the required structured JSON and list every unsupported or missing claim.
 ```
 
-### Draft from a minimal outline
+### Draft from an outline
 
 ```text
-Use $grant-writing-assistant. Use profiles/nihr520436_profile.regenerated.json and turn the outline below into a grant-ready Background and Rationale section. Do not invent facts or citations. Mark missing support as [EVIDENCE NEEDED] and missing project information as [DETAIL NEEDED]. End with questions for the applicant.
+Use $grant-writing-assistant. Use profiles/nihr520436_profile.regenerated.json and turn the outline below into a grant-ready Background and Rationale section. First assess the seven required information groups in prompts/draft-from-outline.md. If fewer than five are ready, return a development scaffold rather than generic finished prose. Do not invent facts or citations. Mark missing support as [EVIDENCE NEEDED] and missing project information as [DETAIL NEEDED]. End with focused questions for the applicant.
 
 Outline:
 - Topic: [TOPIC]
-- Evidence gap: [GAP]
-- Proposed work: [WORK]
-- Intended users: [USERS]
-- Anticipated contribution: [CONTRIBUTION]
+- Problem and evidence: [PROBLEM + EVIDENCE]
+- Population and scope: [POPULATION/SETTING]
+- Research question: [QUESTION]
+- Methods and stages: [METHODS]
+- Public and stakeholder roles: [ROLES]
+- Outputs and decision pathway: [OUTPUT -> USER -> DECISION]
+- Uncertainties and limits: [LIMITS]
 ```
 
 ### Revise in the author's style
