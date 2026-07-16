@@ -13,9 +13,11 @@ Turn the outline below into a grant-ready [SECTION NAME] section of approximatel
 
 Preflight before drafting:
 - Assess whether the outline supplies all seven information groups below: problem/evidence, population/scope, research question, methods/stages, stakeholder roles, outputs/use pathway, and uncertainties/limits.
-- Report each group as READY or MISSING.
-- If fewer than five groups are READY, do not present generic prose as a finished section. Return a structured development scaffold with targeted [DETAIL NEEDED] and [EVIDENCE NEEDED] placeholders, followed by focused applicant questions.
-- If five or more groups are READY, draft the section while retaining placeholders for the remaining gaps.
+- Report each group as READY, READY WITH GAPS, or MISSING.
+- READY means the supplied core substance supports drafting. READY WITH GAPS means the core substance supports drafting but specified evidence or operational details are absent; READY WITH GAPS counts toward the five-group threshold and retains targeted placeholders. MISSING means no usable project substance was supplied.
+- Missing citations alone do not make a clear problem/evidence group MISSING. Treat methods as READY WITH GAPS when the design and stages are supplied but tools, dates, or procedures remain unknown. Treat stakeholder roles as READY WITH GAPS when actors, stages, and decisions are supplied but recruitment, payment, frequency, or governance details remain unknown.
+- If fewer than five groups are READY or READY WITH GAPS, do not present generic prose as a finished section. Return a structured development scaffold with targeted [DETAIL NEEDED] and [EVIDENCE NEEDED] placeholders, followed by focused applicant questions.
+- If five or more groups are READY or READY WITH GAPS, draft the section while retaining placeholders for the remaining gaps.
 - Classify each supplied item as prior/completed work, current evidence or capability, proposed work, or an anticipated output. Keep completed work and post-hoc events in the past; use future tense only for genuinely proposed activities and anticipated outputs.
 - Check method completeness where relevant: design, eligibility, sampling, allocation, sample rationale, comparator, timing, outcomes, data collection, analysis, missing-data handling, quality assurance or blinding, and ethics. Do not confuse random sampling with randomised allocation.
 
@@ -27,6 +29,7 @@ Requirements:
 - Use the author's established terminology, sentence cadence, cautious tone, and future-planning style.
 - Preserve every supplied fact, number, named entity, and citation exactly.
 - Do not invent evidence, statistics, citations, collaborators, methods, costs, dates, outcomes, or funder requirements.
+- Profile vocabulary must not add a methodological concept, project feature, stakeholder role, or output absent from the outline or source documents. Use technical profile terms only when supported by the project content.
 - If evidence is missing, insert [EVIDENCE NEEDED].
 - If a factual or methodological detail is missing, insert [DETAIL NEEDED].
 - Distinguish current evidence from proposed work and anticipated contribution.

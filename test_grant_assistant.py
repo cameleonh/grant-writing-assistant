@@ -58,6 +58,20 @@ class GrantAssistantTests(unittest.TestCase):
         self.assertEqual(result["preferred_terms_used"], ["evidence synthesis"])
         self.assertEqual(result["avoid_terms_found"], ["proves"])
 
+    def test_outline_readiness_contract_preserves_usable_groups_with_gaps(self):
+        root = Path(__file__).parent
+        paths = [
+            root / ".codex" / "skills" / "grant-writing-assistant" / "SKILL.md",
+            root / ".claude" / "skills" / "grant-writing-assistant" / "SKILL.md",
+            root / "prompts" / "draft-from-outline.md",
+        ]
+        for path in paths:
+            text = path.read_text(encoding="utf-8")
+            self.assertIn("READY WITH GAPS", text)
+            self.assertIn("counts toward the five-group threshold", text)
+            self.assertIn("Missing citations alone", text)
+            self.assertIn("Profile vocabulary must not add", text)
+
     def test_docling_conversion_failure_uses_pypdf_fallback(self):
         source = Path("synthetic.pdf")
         page = MagicMock()

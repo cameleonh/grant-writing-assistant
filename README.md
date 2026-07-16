@@ -116,6 +116,8 @@ The drafting workflow includes a specificity gate. It aims to connect actor, tar
 
 It also applies two consistency gates. The temporal gate separates completed work, current evidence, proposed activities, and anticipated outputs, preventing known results or post-hoc exclusions from being rewritten as future plans. The method gate distinguishes sampling from allocation and checks design, eligibility, sample rationale, comparator, timing, outcomes, analysis, missing data, quality assurance or blinding, and ethics. Missing elements remain explicit rather than being invented.
 
+Readiness has three states. `READY` is complete enough to draft, `READY WITH GAPS` has usable core substance plus explicit placeholders, and `MISSING` has no usable project substance. `READY WITH GAPS` counts toward the five-group threshold, so absent citations, tool names, dates, or operational arrangements do not suppress an otherwise supported draft. Profile vocabulary shapes wording only; it must not add methods, project features, stakeholder roles, or outputs.
+
 ### Input quality determines output quality
 
 For the closest match to the reference application's form and style, provide:
