@@ -1,0 +1,754 @@
+{
+  "schema_version": 1,
+  "source": "NIHR520436 Seilin S Uhm - Full Application.pdf",
+  "parser": "docling",
+  "parser_fallback": null,
+  "document": {
+    "pages": 42,
+    "characters": 127339,
+    "words": 14967
+  },
+  "grant_context": {
+    "funder": "NIHR",
+    "programme": "Evidence Synthesis Programme",
+    "application_id": "NIHR520436",
+    "domain": "health and care evidence synthesis",
+    "observed_sections": [
+      "NIHR Evidence Synthesis Programme",
+      "LEAD APPLICANT &amp; RESEARCH TEAM",
+      "Lead Applicant",
+      "Joint Lead Applicant",
+      "Co-Applicants",
+      "ADMINISTRATIVE INFORMATION",
+      "Scientific Abstract",
+      "Plain English Summary",
+      "APPLICATION DETAILS",
+      "Changes from Previous Stage",
+      "Working with People and Communities Summary",
+      "SUMMARY BUDGET",
+      "Justification of Costs",
+      "ACKNOWLEDGEMENT AND CONFLICTS",
+      "Detailed Research Plan : Experiences of Care and Hidden Inequities after Child Death (ECHO) - An Evidence Synthesis",
+      "1. Background and rationale",
+      "2. Aims and objectives",
+      "3. Methodology/plan",
+      "Targeted documentary analysis of UK policy and practice materials (WP1-3)",
+      "4. Knowledge mobilisation, dissemination and impact",
+      "5. Project management",
+      "6. Intellectual property and commercialisation",
+      "ECHO programme structure",
+      "Programmelogicmodel",
+      "Project Management Plan (30 months)",
+      "ECHO: Experiences of Care and Hidden Inequities after Child Death An Evidence Synthesis",
+      "Reference List for the Detailed Research Plan: Experiences of Care and Hidden Inequities after Child Death (ECHO) - An Evidence Synthesis",
+      "Re ECHO",
+      "To whom it may concern,",
+      "To whom it may concern, 14/05/2026 Gugels",
+      "Re: Letter of support for NIHR Evidence Synthesis Programme application",
+      "James Thompson CSci MIScT UK Southern Ambassador - Research lead Daddys With Angels"
+    ]
+  },
+  "style": {
+    "sentence_word_count_mean": 20.7,
+    "sentence_word_count_median": 19,
+    "require_future_tense": true,
+    "signals_per_1000_words": {
+      "future_planning": 2.87,
+      "hedging": 3.61,
+      "first_person_plural": 4.34
+    },
+    "specificity_contract": {
+      "sentence_components": [
+        "actor",
+        "target or population",
+        "method",
+        "output",
+        "decision or use"
+      ],
+      "minimum_components_when_supported": 3,
+      "missing_detail_policy": "use [DETAIL NEEDED] or [EVIDENCE NEEDED] instead of generic filler"
+    },
+    "generic_phrases_to_avoid": [
+      "so that the research remains relevant",
+      "support communication of the findings",
+      "to relevant audiences",
+      "help everyone",
+      "make a meaningful difference"
+    ],
+    "voice": "formal, evidence-led, cautious, implementation-oriented",
+    "features": [
+      "uses future tense for planned work (We will...)",
+      "connects methods to feasibility, relevance, and impact",
+      "uses hedging for interpretation (may, likely, will inform)",
+      "foregrounds affected communities, equity, policy, and service relevance",
+      "uses explicit workstreams, outputs, and governance language"
+    ],
+    "avoid": [
+      "unsupported certainty",
+      "unqualified causal claims",
+      "marketing language",
+      "invented citations or results"
+    ]
+  },
+  "preferred_terms": [
+    {
+      "term": "evidence synthesis",
+      "category": "grant",
+      "preferred": true
+    },
+    {
+      "term": "knowledge mobilisation",
+      "category": "impact",
+      "preferred": true
+    },
+    {
+      "term": "patient and public involvement and engagement",
+      "category": "PPIE",
+      "preferred": true
+    },
+    {
+      "term": "risk of bias",
+      "category": "quality",
+      "preferred": true
+    },
+    {
+      "term": "protocol",
+      "category": "method",
+      "preferred": true
+    },
+    {
+      "term": "quality assurance",
+      "category": "quality",
+      "preferred": true
+    },
+    {
+      "term": "dissemination",
+      "category": "impact",
+      "preferred": true
+    },
+    {
+      "term": "implementation",
+      "category": "impact",
+      "preferred": true
+    },
+    {
+      "term": "governance",
+      "category": "management",
+      "preferred": true
+    }
+  ],
+  "avoid_terms": [
+    "proves",
+    "guarantees",
+    "obviously",
+    "very important",
+    "game-changing"
+  ],
+  "replacements": {
+    "a lot of": "many",
+    "really important": "important",
+    "in order to": "to"
+  },
+  "corpus_terms": [
+    {
+      "term": "evidence",
+      "count": 152,
+      "category": "corpus"
+    },
+    {
+      "term": "death",
+      "count": 113,
+      "category": "corpus"
+    },
+    {
+      "term": "care",
+      "count": 106,
+      "category": "corpus"
+    },
+    {
+      "term": "synthesis",
+      "count": 98,
+      "category": "corpus"
+    },
+    {
+      "term": "support",
+      "count": 98,
+      "category": "corpus"
+    },
+    {
+      "term": "health",
+      "count": 94,
+      "category": "corpus"
+    },
+    {
+      "term": "research",
+      "count": 83,
+      "category": "corpus"
+    },
+    {
+      "term": "review",
+      "count": 78,
+      "category": "corpus"
+    },
+    {
+      "term": "family",
+      "count": 76,
+      "category": "corpus"
+    },
+    {
+      "term": "families",
+      "count": 71,
+      "category": "corpus"
+    },
+    {
+      "term": "bereavement",
+      "count": 69,
+      "category": "corpus"
+    },
+    {
+      "term": "child",
+      "count": 63,
+      "category": "corpus"
+    },
+    {
+      "term": "service",
+      "count": 62,
+      "category": "corpus"
+    },
+    {
+      "term": "findings",
+      "count": 60,
+      "category": "corpus"
+    },
+    {
+      "term": "policy",
+      "count": 59,
+      "category": "corpus"
+    },
+    {
+      "term": "across",
+      "count": 57,
+      "category": "corpus"
+    },
+    {
+      "term": "sudden",
+      "count": 55,
+      "category": "corpus"
+    },
+    {
+      "term": "england",
+      "count": 54,
+      "category": "corpus"
+    },
+    {
+      "term": "where",
+      "count": 50,
+      "category": "corpus"
+    },
+    {
+      "term": "economic",
+      "count": 45,
+      "category": "corpus"
+    },
+    {
+      "term": "international",
+      "count": 42,
+      "category": "corpus"
+    },
+    {
+      "term": "experiences",
+      "count": 41,
+      "category": "corpus"
+    },
+    {
+      "term": "wales",
+      "count": 41,
+      "category": "corpus"
+    },
+    {
+      "term": "interpretation",
+      "count": 37,
+      "category": "corpus"
+    },
+    {
+      "term": "unexpected",
+      "count": 37,
+      "category": "corpus"
+    },
+    {
+      "term": "including",
+      "count": 36,
+      "category": "corpus"
+    },
+    {
+      "term": "programme",
+      "count": 35,
+      "category": "corpus"
+    },
+    {
+      "term": "expertise",
+      "count": 35,
+      "category": "corpus"
+    },
+    {
+      "term": "outcomes",
+      "count": 35,
+      "category": "corpus"
+    },
+    {
+      "term": "qualitative",
+      "count": 34,
+      "category": "corpus"
+    },
+    {
+      "term": "after",
+      "count": 33,
+      "category": "corpus"
+    },
+    {
+      "term": "bereaved",
+      "count": 33,
+      "category": "corpus"
+    },
+    {
+      "term": "through",
+      "count": 32,
+      "category": "corpus"
+    },
+    {
+      "term": "echo",
+      "count": 31,
+      "category": "corpus"
+    },
+    {
+      "term": "methodological",
+      "count": 31,
+      "category": "corpus"
+    },
+    {
+      "term": "outputs",
+      "count": 31,
+      "category": "corpus"
+    },
+    {
+      "term": "implementation",
+      "count": 31,
+      "category": "corpus"
+    },
+    {
+      "term": "transferability",
+      "count": 30,
+      "category": "corpus"
+    },
+    {
+      "term": "recommendations",
+      "count": 30,
+      "category": "corpus"
+    },
+    {
+      "term": "costs",
+      "count": 29,
+      "category": "corpus"
+    },
+    {
+      "term": "services",
+      "count": 28,
+      "category": "corpus"
+    },
+    {
+      "term": "resource",
+      "count": 28,
+      "category": "corpus"
+    },
+    {
+      "term": "provide",
+      "count": 27,
+      "category": "corpus"
+    },
+    {
+      "term": "strategic",
+      "count": 26,
+      "category": "corpus"
+    },
+    {
+      "term": "partnership",
+      "count": 26,
+      "category": "corpus"
+    },
+    {
+      "term": "young",
+      "count": 26,
+      "category": "corpus"
+    },
+    {
+      "term": "work",
+      "count": 26,
+      "category": "corpus"
+    },
+    {
+      "term": "data",
+      "count": 26,
+      "category": "corpus"
+    },
+    {
+      "term": "studies",
+      "count": 26,
+      "category": "corpus"
+    },
+    {
+      "term": "systems",
+      "count": 24,
+      "category": "corpus"
+    },
+    {
+      "term": "contextualisation",
+      "count": 24,
+      "category": "corpus"
+    },
+    {
+      "term": "relevant",
+      "count": 24,
+      "category": "corpus"
+    },
+    {
+      "term": "relevance",
+      "count": 23,
+      "category": "corpus"
+    },
+    {
+      "term": "methods",
+      "count": 23,
+      "category": "corpus"
+    },
+    {
+      "term": "proposed",
+      "count": 22,
+      "category": "corpus"
+    },
+    {
+      "term": "role",
+      "count": 22,
+      "category": "corpus"
+    },
+    {
+      "term": "professional",
+      "count": 22,
+      "category": "corpus"
+    },
+    {
+      "term": "access",
+      "count": 22,
+      "category": "corpus"
+    },
+    {
+      "term": "systematic",
+      "count": 22,
+      "category": "corpus"
+    },
+    {
+      "term": "include",
+      "count": 22,
+      "category": "corpus"
+    },
+    {
+      "term": "nihr",
+      "count": 21,
+      "category": "corpus"
+    },
+    {
+      "term": "analysis",
+      "count": 21,
+      "category": "corpus"
+    },
+    {
+      "term": "implications",
+      "count": 21,
+      "category": "corpus"
+    },
+    {
+      "term": "clinical",
+      "count": 21,
+      "category": "corpus"
+    },
+    {
+      "term": "risk",
+      "count": 21,
+      "category": "corpus"
+    },
+    {
+      "term": "practice",
+      "count": 21,
+      "category": "corpus"
+    },
+    {
+      "term": "wider",
+      "count": 21,
+      "category": "corpus"
+    },
+    {
+      "term": "image",
+      "count": 20,
+      "category": "corpus"
+    },
+    {
+      "term": "information",
+      "count": 20,
+      "category": "corpus"
+    },
+    {
+      "term": "extraction",
+      "count": 20,
+      "category": "corpus"
+    },
+    {
+      "term": "dissemination",
+      "count": 20,
+      "category": "corpus"
+    },
+    {
+      "term": "sub-study",
+      "count": 20,
+      "category": "corpus"
+    },
+    {
+      "term": "quantitative",
+      "count": 20,
+      "category": "corpus"
+    },
+    {
+      "term": "social",
+      "count": 20,
+      "category": "corpus"
+    },
+    {
+      "term": "documentary",
+      "count": 19,
+      "category": "corpus"
+    },
+    {
+      "term": "communication",
+      "count": 19,
+      "category": "corpus"
+    },
+    {
+      "term": "guidance",
+      "count": 19,
+      "category": "corpus"
+    },
+    {
+      "term": "what",
+      "count": 19,
+      "category": "corpus"
+    },
+    {
+      "term": "inequities",
+      "count": 18,
+      "category": "corpus"
+    },
+    {
+      "term": "university",
+      "count": 18,
+      "category": "corpus"
+    },
+    {
+      "term": "department",
+      "count": 18,
+      "category": "corpus"
+    },
+    {
+      "term": "reporting",
+      "count": 18,
+      "category": "corpus"
+    },
+    {
+      "term": "pathways",
+      "count": 18,
+      "category": "corpus"
+    },
+    {
+      "term": "pregnancy",
+      "count": 18,
+      "category": "corpus"
+    },
+    {
+      "term": "needs",
+      "count": 18,
+      "category": "corpus"
+    },
+    {
+      "term": "parent",
+      "count": 18,
+      "category": "corpus"
+    },
+    {
+      "term": "experience",
+      "count": 18,
+      "category": "corpus"
+    },
+    {
+      "term": "input",
+      "count": 18,
+      "category": "corpus"
+    },
+    {
+      "term": "organisation",
+      "count": 17,
+      "category": "corpus"
+    },
+    {
+      "term": "protocol",
+      "count": 17,
+      "category": "corpus"
+    },
+    {
+      "term": "quality",
+      "count": 17,
+      "category": "corpus"
+    },
+    {
+      "term": "investigation",
+      "count": 17,
+      "category": "corpus"
+    },
+    {
+      "term": "loss",
+      "count": 17,
+      "category": "corpus"
+    },
+    {
+      "term": "stage",
+      "count": 17,
+      "category": "corpus"
+    },
+    {
+      "term": "scope",
+      "count": 17,
+      "category": "corpus"
+    },
+    {
+      "term": "group",
+      "count": 17,
+      "category": "corpus"
+    },
+    {
+      "term": "identify",
+      "count": 17,
+      "category": "corpus"
+    },
+    {
+      "term": "stakeholder",
+      "count": 17,
+      "category": "corpus"
+    },
+    {
+      "term": "cochrane",
+      "count": 17,
+      "category": "corpus"
+    },
+    {
+      "term": "full",
+      "count": 16,
+      "category": "corpus"
+    },
+    {
+      "term": "impact",
+      "count": 16,
+      "category": "corpus"
+    },
+    {
+      "term": "project",
+      "count": 16,
+      "category": "corpus"
+    },
+    {
+      "term": "language",
+      "count": 16,
+      "category": "corpus"
+    },
+    {
+      "term": "ppie",
+      "count": 16,
+      "category": "corpus"
+    },
+    {
+      "term": "organisations",
+      "count": 16,
+      "category": "corpus"
+    },
+    {
+      "term": "statutory",
+      "count": 16,
+      "category": "corpus"
+    },
+    {
+      "term": "contributors",
+      "count": 16,
+      "category": "corpus"
+    },
+    {
+      "term": "whether",
+      "count": 16,
+      "category": "corpus"
+    },
+    {
+      "term": "appropriate",
+      "count": 16,
+      "category": "corpus"
+    },
+    {
+      "term": "processes",
+      "count": 16,
+      "category": "corpus"
+    },
+    {
+      "term": "development",
+      "count": 15,
+      "category": "corpus"
+    },
+    {
+      "term": "commitment",
+      "count": 15,
+      "category": "corpus"
+    },
+    {
+      "term": "senior",
+      "count": 15,
+      "category": "corpus"
+    },
+    {
+      "term": "search",
+      "count": 15,
+      "category": "corpus"
+    },
+    {
+      "term": "lived-experience",
+      "count": 15,
+      "category": "corpus"
+    },
+    {
+      "term": "about",
+      "count": 15,
+      "category": "corpus"
+    },
+    {
+      "term": "follow-up",
+      "count": 15,
+      "category": "corpus"
+    },
+    {
+      "term": "examine",
+      "count": 15,
+      "category": "corpus"
+    },
+    {
+      "term": "equity",
+      "count": 15,
+      "category": "corpus"
+    },
+    {
+      "term": "involvement",
+      "count": 15,
+      "category": "corpus"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "source": "synthetic_application.pdf",
+  "parser": "example",
+  "document": {"pages": 1, "characters": 240, "words": 36},
+  "grant_context": {
+    "funder": "Example Health Funder",
+    "programme": "Evidence Synthesis Programme",
+    "application_id": "EXAMPLE-001",
+    "domain": "community health",
+    "observed_sections": ["1. Background and rationale", "2. Aims and objectives"]
+  },
+  "style": {
+    "voice": "formal, evidence-led, cautious, implementation-oriented",
+    "require_future_tense": true
+  },
+  "preferred_terms": [
+    {"term": "evidence synthesis", "category": "grant", "preferred": true},
+    {"term": "knowledge mobilisation", "category": "impact", "preferred": true}
+  ],
+  "avoid_terms": ["proves", "guarantees", "obviously"],
+  "replacements": {"a lot of": "many", "in order to": "to"},
+  "corpus_terms": []
+}

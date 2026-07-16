@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grant-writing-assistant"
+version = "0.1.0"
+description = "Evidence-preserving grant-writing skill and validation harness"
+requires-python = ">=3.11"
+dependencies = [
+  "docling==2.113.0",
+  "pypdf==6.6.2"
+]
+
+[project.scripts]
+grant-assistant = "grant_assistant:main"
+grant-harness = "grant_writer.harness:main"
+
+[tool.setuptools]
+py-modules = ["grant_assistant"]
+
+[tool.setuptools.packages.find]
+include = ["grant_writer*"]

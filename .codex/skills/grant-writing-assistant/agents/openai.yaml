@@ -1,0 +1,4 @@
+interface:
+  display_name: "Grant Writing Assistant"
+  short_description: "Evidence-grounded grant drafting and strict review"
+  default_prompt: "Use $grant-writing-assistant with a private source, funder rubric, and style profile to draft or audit a grant section, then require strict evidence validation."
